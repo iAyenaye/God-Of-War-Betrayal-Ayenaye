@@ -1,0 +1,11 @@
+godofwar-java — Cloudflare Workers
+
+Extract the entire ZIP, then open Command Prompt in the folder containing
+wrangler.jsonc and the public folder. With Node.js/npm installed, run:
+
+    npx wrangler@4 deploy
+
+If you need to sign in first, run npx wrangler@4 login. Wrangler prints
+the live URL after a successful deploy. Deploying to the same Cloudflare
+account and Worker name updates that Worker. This is a Workers project,
+not a Cloudflare Pages Direct Upload project.

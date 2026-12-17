@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>God of War: Betrayal</title><link rel="stylesheet" href="player.css"></head><body><main id="display"><canvas id="screen" width="240" height="320" tabindex="0" aria-label="God of War: Betrayal"></canvas><output id="gow-fps-counter" hidden aria-live="off">— FPS</output><div id="overlay" class="loading"><div><p id="status" role="status">Loading game…</p></div></div>
+<aside id="gow-settings" aria-label="Game settings" hidden>
+  <div class="gow-ribbon">
+    <img class="gow-blade" src="settings-blade.png" alt="" draggable="false" width="118" height="66">
+    <nav aria-label="Settings categories">
+      <button type="button" data-open="graphics" aria-expanded="false" aria-controls="gow-graphics">Graphics</button>
+      <button type="button" data-open="controls" aria-expanded="false" aria-controls="gow-controls">Controls</button>
+      <button type="button" data-open="cheers" aria-expanded="false" aria-controls="gow-cheers">Cheers</button>
+    </nav>
+  </div>
+  <section id="gow-graphics" class="gow-sheet" aria-label="Graphics settings" hidden>
+    <div class="gow-option"><span>Scaling</span><button type="button" data-scale aria-label="Change graphics scaling"></button></div>
+    <div class="gow-option"><span>Resolution</span><button type="button" data-display="0" aria-label="Change resolution"></button></div>
+    <div class="gow-option"><label for="gow-fps-mode">FPS</label><select id="gow-fps-mode"><option value="original">Original</option><option value="30">30 FPS</option><option value="unlimited">Unlimited</option></select></div>
+    <div class="gow-option"><span>FPS Counter</span><button type="button" data-fps-counter aria-label="Toggle FPS counter" aria-pressed="false"></button></div>
+    <div class="gow-option"><span>Fullscreen</span><button type="button" data-display="1" aria-label="Toggle fullscreen" aria-pressed="false"></button></div>
+  </section>
+  <section id="gow-controls" class="gow-sheet gow-workbench" aria-label="Control settings" hidden>
+<div class="gow-kicker">Betrayal / Input</div><h2>Spartan Controls</h2>
+<nav class="gow-tab-row" data-control-tabs aria-label="Input type"></nav><div data-control-stage></div></section>
+  <section id="gow-cheers" class="gow-sheet gow-workbench" aria-label="Cheers" hidden>
+<div class="gow-kicker">Betrayal / Community</div><h2>Cheers</h2>
+<nav class="gow-social-links" aria-label="Social profiles"><a href="https://www.youtube.com/channel/UClMDGcXmg2I1ILNwPaFOeZA/" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://www.facebook.com/profile.php?id=61563302035742" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="https://x.com/iAyenaye" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://www.instagram.com/iayenaye/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@iayenaye" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://discord.gg/6ZQDQhvU7" target="_blank" rel="noopener noreferrer">Discord ↗</a></nav>
+<details class="gow-wallets"><summary>Optional support · network QR codes</summary><p class="gow-note">Verify the asset and network in your wallet before sending.</p><div class="gow-tribute"><div><strong>Bitcoin (BTC)</strong><small>Bitcoin network (BTC)</small></div><code>15td5Gw2MhrkaHswE8gVkTqHHy4TxB4ZWi</code><button type="button" data-copy aria-label="Copy Bitcoin (BTC) address on Bitcoin network (BTC)">Copy</button><a class="gow-wallet-qr" href="cheers/tribute-1.png" target="_blank" rel="noopener"><img width="56" height="56" src="cheers/tribute-1.png" alt="Enlarge Bitcoin (BTC) QR · Bitcoin network (BTC)"></a></div><div class="gow-tribute"><div><strong>Ethereum (ETH)</strong><small>Ethereum network (ETH)</small></div><code>0xa7a2ede2defaaf677426bdd9fc84a93179f234b7</code><button type="button" data-copy aria-label="Copy Ethereum (ETH) address on Ethereum network (ETH)">Copy</button><a class="gow-wallet-qr" href="cheers/tribute-2.png" target="_blank" rel="noopener"><img width="56" height="56" src="cheers/tribute-2.png" alt="Enlarge Ethereum (ETH) QR · Ethereum network (ETH)"></a></div><div class="gow-tribute"><div><strong>Solana (SOL)</strong><small>Solana network (SOL)</small></div><code>BRSMNBmakF12suPN1hxPdQxPdxLCiATpEtkk1DqtfxGf</code><button type="button" data-copy aria-label="Copy Solana (SOL) address on Solana network (SOL)">Copy</button><a class="gow-wallet-qr" href="cheers/tribute-3.png" target="_blank" rel="noopener"><img width="56" height="56" src="cheers/tribute-3.png" alt="Enlarge Solana (SOL) QR · Solana network (SOL)"></a></div><div class="gow-tribute"><div><strong>USDT</strong><small>Solana network (SOL)</small></div><code>BRSMNBmakF12suPN1hxPdQxPdxLCiATpEtkk1DqtfxGf</code><button type="button" data-copy aria-label="Copy USDT address on Solana network (SOL)">Copy</button><a class="gow-wallet-qr" href="cheers/tribute-4.png" target="_blank" rel="noopener"><img width="56" height="56" src="cheers/tribute-4.png" alt="Enlarge USDT QR · Solana network (SOL)"></a></div><div class="gow-tribute"><div><strong>USDT</strong><small>Ethereum network (ERC-20)</small></div><code>0xa7a2ede2defaaf677426bdd9fc84a93179f234b7</code><button type="button" data-copy aria-label="Copy USDT address on Ethereum network (ERC-20)">Copy</button><a class="gow-wallet-qr" href="cheers/tribute-5.png" target="_blank" rel="noopener"><img width="56" height="56" src="cheers/tribute-5.png" alt="Enlarge USDT QR · Ethereum network (ERC-20)"></a></div>
+    <p data-copy-status class="gow-note" role="status"></p>
+  </details>
+</section>
+</aside>
+<div id="gow-keypad" aria-label="Touch game controls" hidden></div>
+</main>
+<script src="resources.js"></script>
+<script src="audio/combat-settings.js"></script>
+<script src="audio/k800i-fallback.js"></script>
+<script src="gow-midp-audio.js?v=mobile-fix-1"></script>
+<script src="gow-folder-audio.js?v=mobile-fix-1"></script>
+<script src="display.js?v=mobile-fix-2"></script>
+<script src="combat-hotkeys.js"></script>
+<script src="game.js?v=mobile-fix-2"></script>
+<script src="player.js"></script>
+<script src="touch-layout.js"></script>
+<script src="betrayal-input.js"></script>
+<script src="settings.js"></script></body></html>
